@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Academic graduation cap">
+  <title>Academic graduation cap</title>
+  <path d="M4.5 22.5 32 7.8l27.5 14.7L32 37.2 4.5 22.5Z" fill="#315f78"/>
+  <path d="M14.2 28v14.1c10.1 8.3 25.5 8.3 35.6 0V28L32 37.5 14.2 28Z" fill="#23465d"/>
+  <path d="M59.3 23v17.1" fill="none" stroke="#315f78" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M59.3 40.1c-3.1 2.4-3.1 5.1 0 7.7 3.1-2.6 3.1-5.3 0-7.7Z" fill="#315f78"/>
+  <path d="M55.5 48.4h7.6" stroke="#315f78" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
